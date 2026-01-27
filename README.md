@@ -18,10 +18,9 @@
 ---
 
 ### 📊 GitHub Stats
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YuujInJeong&theme=radical)
+![GitHub Contribution](https://ghchart.rshah.org/YuujInJeong)
 
-![Yuuj's GitHub stats](https://github-readme-stats.vercel.app/api?username=YuujInJeong&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YuujInJeong&layout=compact&theme=radical)
+
 
 ---
 
@@ -135,6 +134,8 @@
 | 2024 | 경기대전환포럼 | 기획진 | AI 클래스룸 기획 및 진행 |
 
 ---
+![Yuuj's GitHub stats](https://github-readme-stats.vercel.app/api?username=YuujInJeong&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YuujInJeong&layout=compact&theme=radical)
 
 ## 📝 Blog
 
