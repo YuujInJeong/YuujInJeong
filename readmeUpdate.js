@@ -1,6 +1,5 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import Parser from "rss-parser";
-const res = await fetch(url);
 
 const README_PATH = "README.md";
 const parser = new Parser();
@@ -13,12 +12,21 @@ function replaceSection(content, start, end, body) {
   return content.replace(regex, `${start}\n${body}\n${end}`);
 }
 
+// 🔹 Velog는 프록시를 통해 fetch
 async function fetchVelogPosts() {
   const url =
     "https://api.rss2json.com/v1/api.json?rss_url=https://velog.io/rss/@yujin_jeong";
+
   const res = await fetch(url);
-  if (!res.ok) throw new Error("Velog RSS proxy fetch failed");
+  if (!res.ok) {
+    throw new Error(`Velog RSS proxy failed: ${res.status}`);
+  }
+
   const data = await res.json();
+  if (!data.items || data.items.length === 0) {
+    throw new Error("Velog RSS returned empty items");
+  }
+
   return data.items.slice(0, 5).map(({ title, link }) => ({ title, link }));
 }
 
@@ -32,6 +40,10 @@ async function fetchVelogPosts() {
     const tistoryFeed = await parser.parseURL(
       "https://realalpaca01.tistory.com/rss"
     );
+
+    if (!tistoryFeed.items.length) {
+      throw new Error("Tistory RSS returned empty items");
+    }
 
     // ---- Velog (프록시) ----
     const velogPosts = await fetchVelogPosts();
@@ -53,6 +65,7 @@ async function fetchVelogPosts() {
       "<!-- TISTORY:END -->",
       tistorySection.trim()
     );
+
     updated = replaceSection(
       updated,
       "<!-- VELOG:START -->",
