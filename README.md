@@ -17,6 +17,14 @@
 
 ---
 
+### 📊 GitHub Stats
+![Yuuj's GitHub stats](https://github-readme-stats.vercel.app/api?username=YuujInJeong&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YuujInJeong&layout=compact&theme=radical)
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YuujInJeong&theme=github-compact)
+
+---
+
 ## 🛠 Tech Stack
 
 ### 💪 Strong
@@ -60,11 +68,12 @@
 | 연도 | 대회/프로젝트명 | 주제/분야 | 수상 내역 | 기관 |
 |------|----------------|-----------|-----------|------|
 | 2025 | 동원 x 카이스트 AI Competition | Unlocking Future Sales & Demographics | **대상 (1위)** | 동원, 카이스트 |
-| 2025 | 당근 Builder's Camp | 당근 빌더스 캠프 | **특별상(2위)** | 당근마켓 |
+| 2025 | 당근 Builder's Camp | 고립/은둔청년을 위한 RE:connect | **특별상(2위)** | 당근 |
 | 2025 | 서울특별시 디지털 공간정보 활용 공모전 | GIS 기반 도시데이터 활용 | **우수상** | 서울특별시 |
+| 2025 | 데이터 안심구역 | 스마트 버스정류장 위치 최적화 | **우수상** | 한국도로교통공사 |
 | 2025 | KHUDA X Lovable 데이터톤 | 잔차(Residual) 기반 안심 경로 추천 서비스 **Re:Zip** | **대상 (1위)** | KHUDA, Lovable |
 | 2025 | 한국정보과학회 KSC | 시각장애인 앱 접근성 자동화 연구 | **포스터 세션 발표** | Korea Software Congress |
-| 2025 | SW인재페스티벌 | 경희대 대표 프로젝트 출전 | **대표 출전** | 경희대학교 |
+| 2025 | SW인재페스티벌 | 시각장애인 앱 접근성 자동화 개발자 툴 제작 (경희대학교) | **대표 출전** | 경희대학교 |
 | 2024 | 현대모비스 X KHUDA ML 프로젝트 컨퍼런스 | 개발•데이터 직군 면접 질문 추천 시스템 | **1위** | 현대모비스, KHUDA |
 | 2024 | CAAS 학술제 | 지속 가능한 물류 시스템 설계 | **대상 (300만원)** | CAAS |
 | 2024 | KHreative StartUP Dream 2.0 | 폴리온 정치 소통 플랫폼 | **혁신상** | 경희대학교 |
@@ -100,11 +109,11 @@
 | 기수 | 연도 | 트랙/역할 | 활동 내용 |
 |------|------|-----------|-----------|
 | 8기 | 2025 | 대외협력부장, NLP 트랙장 | 자연어처리 트랙 운영 및 대외협력 담당 |
-| 7기 | 2024 | 데이터 시각화 스터디장, 회장 | 데이터 시각화 스터디 운영 및 동아리 총괄 |
+| 7기 | 2025 | 데이터 시각화 스터디장, 회장 | 데이터 시각화 스터디 운영 및 동아리 총괄 |
 | 6기 | 2024 | Deploy Session, 회장 | 배포 세션 운영 및 동아리 총괄 |
-| 5기 | 2023 | CV트랙, 홍보부장, 데이터비지니스 트랙장 | 컴퓨터비전 트랙, 홍보, 데이터비지니스 트랙 운영 |
+| 5기 | 2024 | CV트랙, 홍보부장, 데이터비지니스 트랙장 | 컴퓨터비전 트랙, 홍보, 데이터비지니스 트랙 운영 |
 | 4기 | 2023 | 금융트랙, 홍보부장 | 금융트랙 수강 및 홍보 담당 |
-| 3기 | 2022 | 금융트랙 수강 | 금융트랙 참여 |
+| 3기 | 2023 | 금융트랙 수강 | 금융트랙 참여 |
 
 ### 💻 DADINGCODING (대학생연합코딩교육봉사동아리)
 
@@ -127,44 +136,18 @@
 
 ---
 
-## 🌱 Currently Working On
+## 📝 Blog
 
-### 🔬 Research & Development
-- **시각장애인을 위한 앱 접근성 툴** (제작중, 논문 작성중)
-- **개인별 수요함수 모델링을 통한 맞춤 여행 정책 추천 시스템** (최인수, 임주현, 정유진)
-- **GraphNN 기반 MLLM 작업 순서 align 기술**
+| Platform | Link | Description |
+|----------|------|-------------|
+| **Tistory** | [realalpaca01.tistory.com](https://realalpaca01.tistory.com/) | 알고리즘, 통계, ML 학습 기록 |
+| **Velog** | [velog.io/@yujin_jeong](https://velog.io/@yujin_jeong/posts) | 프로젝트 후기, 개발 인사이트 |
 
-### 📊 GitHub Stats
-![Yuuj's GitHub stats](https://github-readme-stats.vercel.app/api?username=YuujInJeong&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YuujInJeong&layout=compact&theme=radical)
-
----
-
-## 📝 Latest Blog Posts
-<!-- TISTORY:START -->
-### Tistory Latest Blog Posts
-- [GPT야 내 사고패턴을 알려줘](https://realalpaca01.tistory.com/entry/GPT%EC%95%BC-%EB%82%B4-%EC%82%AC%EA%B3%A0%ED%8C%A8%ED%84%B4%EC%9D%84-%EC%95%8C%EB%A0%A4%EC%A4%98)
-- [막대 자르기 최소 비용 - 접근법 비교 분석](https://realalpaca01.tistory.com/entry/baek16208)
-- [섬의 개수 - DFS vs BFS로 탐색 알고리즘 비교하기](https://realalpaca01.tistory.com/entry/baek4963)
-- [[핵심 확률/통계] Analysis of Variance (ANOVA 분산분석)](https://realalpaca01.tistory.com/entry/%ED%95%B5%EC%8B%AC-%ED%99%95%EB%A5%A0%ED%86%B5%EA%B3%84-Analysis-of-Variance-ANOVA-%EB%B6%84%EC%82%B0%EB%B6%84%EC%84%9D)
-- [[KHUDA ML 기초 딥다이브] Week 03](https://realalpaca01.tistory.com/entry/KHUDA-ML-%EA%B8%B0%EC%B4%88-%EB%94%A5%EB%8B%A4%EC%9D%B4%EB%B8%8C-Week-03)
-<!-- TISTORY:END -->
-
-<!-- VELOG:START -->
-### Velog Latest Blog Posts
-- [Python GUI를 실행파일로 만들어본 후기](https://velog.io/@yujin_jeong/Python-GUI%EB%A5%BC-%EC%8B%A4%ED%96%89%ED%8C%8C%EC%9D%BC%EB%A1%9C-%EB%A7%8C%EB%93%9C%EC%96%B4%EB%B3%B8-%ED%9B%84%EA%B8%B0)
-- [파이썬 라이브러리(Cython,NetworkX,Louvain,Python-TSP| 성능 최적화와 그래프 알고리즘](https://velog.io/@yujin_jeong/%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%ACCythonNetworkXLouvainPython-TSP-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94%EC%99%80-%EA%B7%B8%EB%9E%98%ED%94%84-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
-- [🔍 BFS vs DFS](https://velog.io/@yujin_jeong/BFS-vs-DFS)
-- [MOVIE SHELF | AI로 영화플리 서비스 만들어본 후기](https://velog.io/@yujin_jeong/MOVIE-SHELF-AI%EB%A1%9C-%EC%98%81%ED%99%94%ED%94%8C%EB%A6%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%A7%8C%EB%93%9C%EC%96%B4%EB%B3%B8-%ED%9B%84%EA%B8%B0)
-- [Lovart AI와 LLM의 사고 메커니즘](https://velog.io/@yujin_jeong/Lovart-AI%EC%99%80-LLM%EC%9D%98-%EC%82%AC%EA%B3%A0-%EB%A9%94%EC%BB%A4%EB%8B%88%EC%A6%98)
-<!-- VELOG:END -->
-
----
-
-## 🐾 GitAnimals
-<a href="https://github.com/devxb/gitanimals">
- <img src="https://render.gitanimals.org/lines/YuujInJeong" width="1000" height="120"/>
-</a>
+### Featured Posts
+- [GPT야 내 사고패턴을 알려줘](https://realalpaca01.tistory.com/entry/GPT%EC%95%BC-%EB%82%B4-%EC%82%AC%EA%B3%A0%ED%8C%A8%ED%84%B4%EC%9D%84-%EC%95%8C%EB%A0%A4%EC%A4%98) - AI와 자기성찰
+- [BFS vs DFS](https://velog.io/@yujin_jeong/BFS-vs-DFS) - 탐색 알고리즘 비교
+- [Python GUI를 실행파일로 만들어본 후기](https://velog.io/@yujin_jeong/Python-GUI%EB%A5%BC-%EC%8B%A4%ED%96%89%ED%8C%8C%EC%9D%BC%EB%A1%9C-%EB%A7%8C%EB%93%9C%EC%96%B4%EB%B3%B8-%ED%9B%84%EA%B8%B0) - 배포 경험
+- [ANOVA 분산분석](https://realalpaca01.tistory.com/entry/%ED%95%B5%EC%8B%AC-%ED%99%95%EB%A5%A0%ED%86%B5%EA%B3%84-Analysis-of-Variance-ANOVA-%EB%B6%84%EC%82%B0%EB%B6%84%EC%84%9D) - 통계 핵심 정리
 
 ---
 
