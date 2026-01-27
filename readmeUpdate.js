@@ -12,22 +12,37 @@ function replaceSection(content, start, end, body) {
   return content.replace(regex, `${start}\n${body}\n${end}`);
 }
 
-// 🔹 Velog는 프록시를 통해 fetch
+// 🔹 Velog: HTML 직접 파싱 (CI 차단 없음)
 async function fetchVelogPosts() {
-  const url =
-    "https://api.rss2json.com/v1/api.json?rss_url=https://velog.io/rss/@yujin_jeong";
+  const res = await fetch("https://velog.io/@yujin_jeong", {
+    headers: {
+      "User-Agent": "Mozilla/5.0",
+    },
+  });
 
-  const res = await fetch(url);
   if (!res.ok) {
-    throw new Error(`Velog RSS proxy failed: ${res.status}`);
+    throw new Error(`Velog HTML fetch failed: ${res.status}`);
   }
 
-  const data = await res.json();
-  if (!data.items || data.items.length === 0) {
-    throw new Error("Velog RSS returned empty items");
+  const html = await res.text();
+
+  // Velog 글 링크 패턴
+  const regex = /href="(\/@yujin_jeong\/[^"]+)".*?<h2[^>]*>(.*?)<\/h2>/gs;
+
+  const posts = [];
+  let match;
+
+  while ((match = regex.exec(html)) !== null && posts.length < 5) {
+    const link = `https://velog.io${match[1]}`;
+    const title = match[2].replace(/<[^>]+>/g, "").trim();
+    posts.push({ title, link });
   }
 
-  return data.items.slice(0, 5).map(({ title, link }) => ({ title, link }));
+  if (posts.length === 0) {
+    throw new Error("Velog HTML parsing returned empty posts");
+  }
+
+  return posts;
 }
 
 (async () => {
@@ -36,7 +51,7 @@ async function fetchVelogPosts() {
 
     const readme = readFileSync(README_PATH, "utf8");
 
-    // ---- Tistory (직접 RSS) ----
+    // ---- Tistory (RSS) ----
     const tistoryFeed = await parser.parseURL(
       "https://realalpaca01.tistory.com/rss"
     );
@@ -45,7 +60,7 @@ async function fetchVelogPosts() {
       throw new Error("Tistory RSS returned empty items");
     }
 
-    // ---- Velog (프록시) ----
+    // ---- Velog (HTML) ----
     const velogPosts = await fetchVelogPosts();
 
     let tistorySection = "### Tistory Latest Blog Posts\n\n";
