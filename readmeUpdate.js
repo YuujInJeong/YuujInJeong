@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import Parser from "rss-parser";
-import fetch from "node-fetch";
+const res = await fetch(url);
 
 const README_PATH = "README.md";
 const parser = new Parser();
