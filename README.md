@@ -18,7 +18,7 @@
 ---
 
 ### 📊 GitHub Stats
-![GitHub Contribution](https://ghchart.rshah.org/YuujInJeong)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YuujInJeong&theme=radical)
 
 ![Yuuj's GitHub stats](https://github-readme-stats.vercel.app/api?username=YuujInJeong&show_icons=true&theme=radical)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YuujInJeong&layout=compact&theme=radical)
