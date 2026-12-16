@@ -62,21 +62,38 @@
 | 📊 **Data Analysis** | 고객 행동 분석, 인사이트 도출 | 데이터 기반 의사결정 |
 
 ---
+## 📄 Research & Publications
+
+| 연도 | 구분 | 제목 | 비고 |
+|------|------|------|------|
+| 2026 | 학술지 (SCIE) | Behavioral Feature-Based Relevance Ranking for Tourism-Policy Recommendation: A Decision-Support Framework | **Engineering Applications of Artificial Intelligence, 제1저자**, [DOI](https://doi.org/10.1016/j.engappai.2026.116544) |
+| 2026 | 학술대회 | 생성형 AI를 활용한 대화형 공정 모니터링 지원 시스템 개발 | 한국디지털산업학회 춘계학술대회, **우수논문상** (공저) |
+| 2026 | 학술대회 | An End-to-End EEG-LLM Framework for Imagined Speech Command Control | INFORMS Annual Meeting 2026 (공저) |
+| 2025 | 학술대회 | 맥락 정보를 활용한 모바일 접근성 진단 및 코드 수정 제안 시스템 | 한국소프트웨어종합학술대회(KSC 2025) 학부생 논문경진대회, **장려상** |
+| 2025 | 학술대회 | 개인별 수요함수 모델링을 통한 맞춤 여행 정책 추천 시스템 | 대한산업공학회 추계학술대회, 포스터 (공동 1저자) |
+| 2025 | 학술대회 | PCMCI+ 알고리즘을 활용한 금속 선물과 암호화폐 시장의 인과적 리스크 전이 분석 | 대한산업공학회 추계학술대회, 포스터 (공저) |
+| 2023 | 학술대회 | 시간 그래프 위상과 딥러닝 기반 산업용 금속 리스크 경계 전이 분석 | 한국데이터정보과학회 춘계학술논문발표회, **장려상** (공저) |
+
+---
+
 ## 🏅 Awards & Competitions
 
 | 연도 | 대회/프로젝트명 | 주제/분야 | 수상 내역 | 기관 |
 |------|----------------|-----------|-----------|------|
+| 2026 | KHUDA 제8기 심화 프로젝트 컨퍼런스 | 자소서 기반 후속 인터뷰 응답 분석을 통한 지원 경험 진정성 검증 (팀 VERITAS) | **우수상** | KHUDA |
+| 2026 | 한국디지털산업학회 춘계학술대회 | 생성형 AI 기반 대화형 공정 모니터링 지원 시스템 | **우수논문상** | 한국디지털산업학회 |
+| 2025 | 한국소프트웨어종합학술대회 KSC 2025 | 시각장애인 앱 접근성 자동 진단 및 수정 제안 | **학부생 논문경진대회 장려상** | 한국정보과학회 |
+| 2025 | 데이터안심구역 활용 공동경진대회 | 스마트 버스정류장 위치 최적화 (팀 E-STATION) | **최우수상** | 한국교통안전공단 |
+| 2025 | 서울특별시 디지털 공간정보 활용 공모전 | GIS 기반 도시데이터 활용 (팀 E-Station) | **우수상** | 서울특별시 |
 | 2025 | 동원 x 카이스트 AI Competition | Unlocking Future Sales & Demographics | **대상 (1위)** | 동원, 카이스트 |
-| 2025 | 당근 Builder's Camp | 고립/은둔청년을 위한 RE:connect | **특별상(2위)** | 당근 |
-| 2025 | 서울특별시 디지털 공간정보 활용 공모전 | GIS 기반 도시데이터 활용 | **우수상** | 서울특별시 |
-| 2025 | 데이터 안심구역 | 스마트 버스정류장 위치 최적화 | **우수상** | 한국도로교통공사 |
 | 2025 | KHUDA X Lovable 데이터톤 | 잔차(Residual) 기반 안심 경로 추천 서비스 **Re:Zip** | **대상 (1위)** | KHUDA, Lovable |
-| 2025 | 한국정보과학회 KSC | 시각장애인 앱 접근성 자동화 연구 | **포스터 세션 발표** | Korea Software Congress |
-| 2025 | SW인재페스티벌 | 시각장애인 앱 접근성 자동화 개발자 툴 제작 (경희대학교) | **대표 출전** | 경희대학교 |
-| 2024 | 현대모비스 X KHUDA ML 프로젝트 컨퍼런스 | 개발•데이터 직군 면접 질문 추천 시스템 | **1위** | 현대모비스, KHUDA |
-| 2024 | CAAS 학술제 | 지속 가능한 물류 시스템 설계 | **대상 (300만원)** | CAAS |
+| 2025 | 당근 Builder's Camp | 고립/은둔청년을 위한 RE:connect | **특별상(2위)** | 당근 |
+| 2025 | KHUDA 7기 ML 토이프로젝트 컨퍼런스 | 직군 면접 질문 추천시스템 | **우수상** | 현대모비스 후원, KHUDA |
+| 2025 | KHUDA 7기 ML 토이프로젝트 컨퍼런스 | 한국어 맞춤법 추천시스템 **나랏말싸미** | **특별상** | 현대모비스 후원, KHUDA |
+| 2025 | SW인재페스티벌 | 시각장애인 앱 접근성 자동화 개발자 툴 (경희대학교) | **대표 출전** | 경희대학교 |
+| 2024 | CAAS 동아리학술전시회 | 지속 가능한 물류 시스템 설계 (학술부문) | **대상** | 경희대학교 |
 | 2024 | KHreative StartUP Dream 2.0 | 폴리온 정치 소통 플랫폼 | **혁신상** | 경희대학교 |
-| 2024 | KVS 육성사업 10기 | 스타트업 육성 | **유망팀 수상 (500만원)** | 경희대학교 |
+| 2024 | KVS 육성사업 10기 | 스타트업 육성 | **유망팀 선정** | 경희대학교 |
 | 2024 | KHU Valley Program 12기 | LOST BEAN 커피박 제품 | **장려상** | 경희대학교 |
 | 2024 | Sesac 해커톤 | 파이노티(청소년 금융 AI챗봇) | **본선 34위** | Sesac |
 | 2024 | 고용노동 공공데이터 공모전 | 자격증 정보 및 학습 관리 앱 | **장려상** | 고용노동부 |
@@ -84,8 +101,8 @@
 | 2024 | 경남 신사업 발굴 아이디어 공모전 | 농수산물 유통 플랫폼 | **우수상** | 경상남도 |
 | 2024 | 충북 공공데이터 활용 창업경진대회 | 공공데이터 기반 창업 | **본선 진출** | 충청북도 |
 | 2023 | 창원 빅데이터 공모전 | Graph 기반 농수산물류 플랫폼 | **대상 (1위)** | 창원시 |
-| 2023 | KVS 육성사업 8기 | 달력형 인센스 페이퍼 | **성장팀 수상 (300만원)** | 경희대학교 |
-| 2023 | KHU Valley Program 10기 | 워킹홀리데이 통합 플랫폼 | **장려상 (50만원)** | 경희대학교 |
+| 2023 | KVS 육성사업 8기 | 달력형 인센스 페이퍼 | **성장팀 선정** | 경희대학교 |
+| 2023 | KHU Valley Program 10기 | 워킹홀리데이 통합 플랫폼 | **장려상** | 경희대학교 |
 | 2023 | 서울특별시 유공자 표창장 | 사회봉사 | **표창장** | 서울특별시 |
 
 ---
@@ -153,7 +170,8 @@
 ---
 
 ## 🎓 Education
-- **경희대학교 산업경영공학과** (2021.03 ~ 2026.02)
+- **경희대학교 대학원 빅데이터응용학과** 석사과정, 산업 AI 연구실(IAI Lab)
+- **경희대학교 산업경영공학과** 학사 (2021.03 ~ 2026.02)
 - **안산동산고등학교** (2017 ~ 2019)
 
 ---
@@ -179,7 +197,7 @@ I'm a **Pelican Mindset Developer** 🦈 who believes in "Just Do It First!" - d
 - **Cloud Native Development**: Improving production-level deployment skills
 - **AI/ML Engineering**: Building scalable AI services with research experience
 - **Open Source**: Contributing to meaningful projects
-- **Research**: Working as external researcher in Materials Science & IAI Lab
+- **Research**: M.S. student at the Industrial AI Lab, Kyung Hee University. First-author EAAI paper on behavioral-feature-based relevance ranking; current interests in agentic UI, human-on-the-loop systems, and ad optimization
 
 ### 🛠️ Tech Stack
 **Strong**: Python, React, Flutter, AI/ML  
